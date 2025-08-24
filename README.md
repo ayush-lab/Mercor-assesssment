@@ -47,11 +47,6 @@ Mercor is an intelligent recruitment management system that automates and optimi
 - **Zod 3.25.76** - Schema validation
 - **date-fns 3.6.0** - Date manipulation utilities
 
-### Data Visualization
-
-- **Recharts 2.15.4** - React charting library
-- **React Day Picker** - Date selection component
-
 ### Development Tools
 
 - **ESLint** - Code linting and formatting
